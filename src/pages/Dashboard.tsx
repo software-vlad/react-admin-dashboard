@@ -2,7 +2,7 @@ import { StatCard } from "../components/StatCard";
 
 export default function Dashboard() {
   return (
-    <div style={{ padding: 24, background: "#0a0a0a", minHeight: "100vh", fontFamily: "system-ui" }}>
+    <div>
       <h1 style={{ color: "#fff", fontSize: 28, marginBottom: 24 }}>Dashboard</h1>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: 16 }}>
         <StatCard label="Revenue" value="$45,231" change="+12.5%" />
